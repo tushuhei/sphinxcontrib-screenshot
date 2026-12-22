@@ -36,7 +36,7 @@ jobs:
           import subprocess
           import sys
 
-          result = subprocess.run(['uv', 'run', '--no-sync', 'pytest'], capture_output=True, text=True)
+          result = subprocess.run(['uv', 'run', '--no-sync', 'pytest'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
           output = result.stdout
           print(output)
           if result.returncode > 0:

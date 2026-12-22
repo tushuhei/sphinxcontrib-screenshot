@@ -24,7 +24,7 @@ classifiers = [
 requires-python = ">=3.12"
 dependencies = [
     "playwright",
-    "sphinx",
+    "sphinx>=8",
     "portpicker",
 ]
 
