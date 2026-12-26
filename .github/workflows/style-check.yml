@@ -23,10 +23,10 @@ jobs:
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
-      - name: Setup python 3.12
-        run: uv python install 3.12
+      - name: Setup python 3.13
+        run: uv python install 3.13
       - name: Install dependencies
-        run: uv sync --frozen --extra dev --python 3.12
+        run: uv sync --frozen --extra dev --python 3.13
       - name: Run isort
         run: uv run --no-sync isort --diff --check sphinxcontrib tests
       - name: Run yapf

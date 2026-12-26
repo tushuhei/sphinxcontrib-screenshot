@@ -16,12 +16,11 @@ classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Operating System :: OS Independent",
     "License :: OSI Approved :: Apache Software License",
-    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 dependencies = [
     "playwright",
     "sphinx>=8",
@@ -76,7 +75,7 @@ column_limit = 79
 indent-size = 2
 
 [tool.mypy]
-python_version = "3.12"
+python_version = "3.13"
 ignore_missing_imports = true
 follow_imports = "silent"
 pretty = true
@@ -86,7 +85,6 @@ explicit_package_bases = true
 [tool.tox]
 requires = ["tox>=4.19"]
 env_list = [
-    "py312",
     "py313",
     "py314",
     "py315",
