@@ -1569,7 +1569,7 @@ wheels = [
 
 [[package]]
 name = "sphinxcontrib-screenshot"
-version = "2.1.4"
+version = "2.2.0"
 source = { editable = "." }
 dependencies = [
     { name = "playwright" },
